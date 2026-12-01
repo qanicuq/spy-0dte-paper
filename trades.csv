@@ -1,3 +1,4 @@
 date,strike,contracts,entry_time,entry_ask,entry_bid,exit_time,exit_price,exit_reason,result,balance
 2026-11-27,720.0,2,10:00,2.42,2.41,10:09,3.02,target,119.92,2119.92
 2026-11-30,731.0,2,10:00,2.3,2.28,10:03,2.88,target,115.92,2235.84
+2026-12-01,738.0,2,10:00,1.91,1.88,10:57,2.39,target,95.92,2331.76
