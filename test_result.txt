@@ -1,1 +1,1 @@
-Feed works. Data as of 16:14 ET, SPY ~760.55, 761 call bid 0.17 / ask 0.18.
+Feed works. Data as of 11:26 ET, SPY ~740.29, 740 call bid 0.56 / ask 0.57.
